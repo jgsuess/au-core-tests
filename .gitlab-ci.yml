@@ -8,7 +8,7 @@ stages:
 build:
   stage: build
   # trixie, not bookworm: fhir-frog needs Java 21, which bookworm does not ship (trixie's default JRE is 21).
-  image: node:20-trixie
+  image: node:24-trixie
   cache:
     key: fhir-frog-testscript-render-m2
     paths:
@@ -29,6 +29,7 @@ build:
     - java -version && mvn -v
     - gem install jekyll bundler --no-document
     - npm install -g fsh-sushi
+    - node -v && sushi --version
     - curl -sL -o publisher.jar https://github.com/HL7/fhir-ig-publisher/releases/latest/download/publisher.jar
     # Test Cases pages: rendered from each input/resources/ TestScript by fhir-frog's
     # fhir-frog-testscript-render module (a genuine cross-repo dependency - that module lives in
