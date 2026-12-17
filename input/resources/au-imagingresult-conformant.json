@@ -57,8 +57,8 @@
         "coding": [
           {
             "system": "http://snomed.info/sct",
-            "code": "399139009",
-            "display": "Chest X-ray, lateral view"
+            "code": "1290961009",
+            "display": "Plain X-ray of chest, lateral"
           }
         ],
         "text": "Lateral view"
