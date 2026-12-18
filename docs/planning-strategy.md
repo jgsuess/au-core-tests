@@ -148,7 +148,7 @@ makes the IG Publisher self-install under the special `#dev`/`#current`
 package-cache moniker, and that moniker makes
 `FilesystemPackageCacheManager` attempt a live currency check against a
 real package registry on every load — which throws, because this package
-isn't published to any real registry. `install-to-cache.sh` installs
+isn't published to any real registry. `scripts/install-to-cache.sh` installs
 locally under the real `0.1.0` tag specifically to avoid that.
 
 The `build.fhir.org` copy is a **separate, parallel distribution path**,
@@ -166,7 +166,7 @@ package registry or the local `~/.fhir/packages` cache — it does not fetch
 directly from a `build.fhir.org` URL. So today, "run the build.fhir.org
 copy for real" still means: download `package.tgz` from
 `https://build.fhir.org/ig/jgsuess/au-core-tests/package.tgz`, then
-`install-to-cache.sh` it in, same mechanism as installing a locally-built
+`scripts/install-to-cache.sh` it in, same mechanism as installing a locally-built
 copy. Teaching `TestPackageResolver` (or a new frog-runner-side option) to
 fetch a CI-build package straight from its `build.fhir.org` URL would close
 that loop, but is out of scope for this repo's own extraction — it's a

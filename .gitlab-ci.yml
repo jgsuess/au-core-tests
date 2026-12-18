@@ -64,6 +64,11 @@ build:
     # IG Publisher 3.0.11 (2026-12-09) refuses to run a template's scripts unless the template is trusted
     # by name. local-template extends HL7's fhir.base.template, which this job always ran; trust only that.
     - java -jar publisher.jar -ig . -tx n/a -trust-template fhir.base.template
+  # Keep the built package: downstream consumers (frog-runner bundles it unpacked) take it from here.
+  artifacts:
+    paths:
+      - output/package.tgz
+    expire_in: 4 weeks
 
 # Build-only mirror: gitlab.com/fhirfrog/test-igs/au/au-core-tests is canonical; nobody authors on GitHub.
 # Pushed here purely so HL7's auto-builder (GitHub-only) has a public repo to build from - see

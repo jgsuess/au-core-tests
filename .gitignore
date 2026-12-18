@@ -1,6 +1,6 @@
 .cache/
 publisher.jar
-# IG Publisher build artifacts (java -jar publisher.jar -ig . -tx n/a - see README/install-to-cache.sh)
+# IG Publisher build artifacts (java -jar publisher.jar -ig . -tx n/a - see README/scripts/install-to-cache.sh)
 output/
 temp/
 template/
