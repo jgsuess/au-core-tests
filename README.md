@@ -73,8 +73,8 @@ sushi .                                # quick structural check - see qa summary
 java -jar publisher.jar -ig . -tx n/a  # real build; -tx n/a skips slow/network-dependent
                                         # terminology validation (a single unreachable lookup
                                         # can cost 60s+ per resource otherwise)
-./install-to-cache.sh                  # installs output/package.tgz into ~/.fhir/packages
-                                        # under its real "0.1.0" version - NOT the "#dev"/"#current"
+scripts/install-to-cache.sh           # installs output/package.tgz into ~/.fhir/packages
+                                        # under its real "0.1.1" version - NOT the "#dev"/"#current"
                                         # tag the Publisher's own build-time self-install always
                                         # uses (an internal build artifact, not the intended
                                         # distributable version - that special tag makes
@@ -124,13 +124,13 @@ With `fhir-test-server`-style HAPI instance running and `frog-runner` up:
 ```
 curl -X POST http://localhost:8080/api/runs \
   -H "Content-Type: application/json" \
-  -d '{"testPackage":"fhirfrog.au-core-tests#0.1.0","serverUrl":"http://localhost:8080/fhir","igPackage":"hl7.fhir.au.core#2.0.0"}'
+  -d '{"testPackage":"fhirfrog.au-core-tests#0.1.1","serverUrl":"http://localhost:8080/fhir","igPackage":"hl7.fhir.au.core#2.0.0"}'
 ```
 
 ## What this is still *not*
 
 - Not published to any real package registry - only in the local
-  `~/.fhir/packages` cache via `install-to-cache.sh`, plus the
+  `~/.fhir/packages` cache via `scripts/install-to-cache.sh`, plus the
   build.fhir.org CI copy (discoverable, but not directly installable by
   `FilesystemPackageCacheManager`/`TestPackageResolver` today - see
   `docs/planning-strategy.md`).
