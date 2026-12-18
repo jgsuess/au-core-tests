@@ -35,8 +35,8 @@
       "coding": [
         {
           "system": "http://snomed.info/sct",
-          "code": "419772000",
-          "display": "Family practice"
+          "code": "288565001",
+          "display": "Medical centre"
         }
       ],
       "text": "Medical Center"
