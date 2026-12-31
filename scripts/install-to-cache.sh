@@ -14,7 +14,7 @@ set -euo pipefail
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 PACKAGE_TGZ="$HERE/output/package.tgz"
 PACKAGE_ID="fhirfrog.au-core-tests"
-VERSION="0.1.2"
+VERSION="0.1.3"
 CACHE_DIR="$HOME/.fhir/packages/${PACKAGE_ID}#${VERSION}"
 
 if [ ! -f "$PACKAGE_TGZ" ]; then

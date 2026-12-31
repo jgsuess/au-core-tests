@@ -19,7 +19,7 @@ cloud "Target FHIR servers" {
   [SPARKED FHIRFROG tenant\n(smile.sparked-fhir.com)] as Sparked
 }
 
-Package --> Resolver : resolved as a FHIR package\n(fhirfrog.au-core-tests#0.1.2)
+Package --> Resolver : resolved as a FHIR package\n(fhirfrog.au-core-tests#0.1.3)
 Resolver --> Engine : loads TestScripts
 Engine --> Hapi : executes against
 Engine --> Sparked : executes against

@@ -12,7 +12,7 @@ description: >-
   against the same base - see fhirfrog/au-core-compiler's README for the
   gap-analysis rationale this Test IG grew out of.
 status: draft
-version: 0.1.2
+version: 0.1.3
 fhirVersion: 4.0.1
 copyrightYear: 2026+
 # Deliberately no releaseLabel: "ci-build" (SUSHI's usual default for an unreleased/CI package)
