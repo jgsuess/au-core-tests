@@ -29,7 +29,7 @@
               {
                 "system": "http://snomed.info/sct",
                 "code": "1515311000168102",
-                "display": "Sex assigned at birth"
+                "display": "Biological sex at birth"
               }
             ]
           }
